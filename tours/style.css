@@ -1,0 +1,406 @@
+body{
+    font-family: "Montserrat", sans-serif; 
+    margin: 0;
+    padding: 0;
+}
+li{
+    list-style-type: none;
+}
+a{
+    text-decoration:  none;
+}
+.sectionBig{
+    margin-left: 100px;
+    margin-right: 100px;
+} 
+.soderjanie{
+    background-color: ghostwhite;
+    margin-top: 50px;
+    border: 1px solid black;
+    width: 600px; 
+    padding-right: 10px;
+    padding-left: 10px;
+}
+.textMain p{
+    font-size: 22px;
+}
+.soderjanie li{
+    font-size: 22px;
+}
+.soderjanie a{
+    color: red;
+}
+.soderjanie h2{
+    text-align: center;
+}
+.soderjanie ol{
+    margin-left: 10px;
+}
+.menu {
+    box-shadow:0px 2px 20px 1px gray;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-radius: 25px
+}
+.menu li{
+    list-style-type: none;
+    margin-left: 50px;
+    font-size: 15px;
+    text-transform: uppercase;
+} 
+.menu ul{
+    display: flex;
+    justify-content: center;
+}
+.menu a{
+    color: #000;
+}
+.menu a:hover{
+    color: rgb(40, 34, 161);
+}
+.banner img{
+    height: 500px;
+}
+.banner{
+    margin-top: 20px;
+    text-align: center;
+}
+.tours img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.imgTour{
+    height: 400px;
+}
+.tours p{
+    font-size: 25px;
+}
+.tours{
+    display: flex;
+    justify-content: center;
+    background:linear-gradient(rgba(155, 255, 255, 0.7), rgba(0, 0, 0, 0.8)), 
+    url('https://gor-alp.ru/wa-data/public/blog/img/snaryazhenie-dlya-turizma1.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+}
+.tours h2{
+    text-transform: uppercase;
+    font-size: 30px;
+}
+.cartTour{
+    margin-left: 10px;
+    margin-right: 10px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    text-align: center; 
+}
+.cartTour a{
+    background-color: rgb(110, 250, 210); /* red-1-255 green-1-255 blue-1-255  */
+    color: #2f3634;
+    padding: 10px;
+    border-radius: 10px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+.footer{
+   margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(221, 216, 216);
+    padding: 40px 0;
+}
+.social{
+    width: 50%;
+    text-align: center;
+}
+.oplata{
+    width: 50%;
+    text-align: center;
+}
+.social img{
+     width: 45px;
+    opacity: 0.8; /* как на картинке — немного сероватые */
+    transition: 0.3s;
+
+}
+.social img:hover {
+    opacity: 1;
+}
+
+.social ul{
+   display: flex;
+    justify-content: center;
+    gap: 15px; /* расстояние между иконками */
+    padding: 0;
+}
+.social li{
+    margin-left: 5px;
+    margin-right: 5px;
+}
+.oplata {
+    width: 50%;
+    text-align: center;
+}
+
+.oplata ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px; /* ровные промежутки между логотипами */
+    padding: 0;
+}
+
+.oplata img {
+    height: 40px;       /* одинаковый размер логотипов */
+    object-fit: contain;
+    opacity: 0.7;       /* как на примере — серые */
+    transition: 0.3s;
+}
+
+.oplata img:hover {
+    opacity: 1;
+}
+.contacts{
+    padding-top: 200px;
+    margin-top: 100px;
+    height: 400px;
+    text-align: center; 
+    background:linear-gradient(rgba(55, 55, 155, 0.7), rgba(0, 0, 0, 0.8)),  url('https://www.shutterstock.com/image-photo/using-laptop-show-icon-address-600nw-2521386695.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.contacts input{
+    font-size: 20px;
+    padding: 15px;
+    border-radius: 15px;
+}
+.contacts button{
+    font-size: 25px;
+    padding: 15px;
+    border-radius: 15px;
+    color: white;
+    background-color: green;
+}
+.contacts button:hover{ 
+    color: green;
+    background-color: white;
+}
+.regions {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.regionCard {
+    width: 350px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0px 3px 15px rgba(0,0,0,0.2);
+    text-align: center;
+    padding-bottom: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.regionCard img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.regionCard h2 {
+    font-size: 28px;
+    margin: 15px 0;
+}
+
+.regionCard p {
+    font-size: 18px;
+    padding: 0 15px;
+}
+
+.regionCard:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.3);
+}
+.toursPage {
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.tourCard {
+    width: 360px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 25px;
+    transition: 0.3s;
+}
+
+.tourCard img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.tourCard h2 {
+    font-size: 28px;
+    margin-top: 15px;
+}
+
+.tourCard p {
+    font-size: 18px;
+    padding: 0 20px;
+    margin-bottom: 15px;
+}
+
+.tourCard a {
+    background-color: rgb(110, 250, 210);
+    color: #2f3634;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+.tourCard:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+.aboutHero {
+    margin-top: 40px;
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url('https://www.advantour.com/img/kyrgyzstan/kyrgyzstan-landscape.jpg');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 120px 20px;
+    border-radius: 20px;
+    color: white;
+}
+.aboutHero h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+.aboutHero p {
+    font-size: 22px;
+    opacity: 0.9;
+}
+
+/* About container */
+.about-container {
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-photo {
+    width: 50%;
+}
+.about-photo img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.about-text {
+    width: 50%;
+}
+.about-text h2 {
+    font-size: 32px;
+}
+.about-text p {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Facts */
+.titleCenter {
+    text-align: center;
+    font-size: 35px;
+    margin-top: 40px;
+}
+.facts {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 30px;
+}
+.fact {
+    width: 200px;
+    text-align: center;
+}
+.fact h1 {
+    font-size: 45px;
+    color: rgb(40, 90, 200);
+}
+.fact p {
+    font-size: 20px;
+}
+
+/* Why us */
+.whyus {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.whyCard {
+    width: 260px;
+    text-align: center;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+.whyCard img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+.whyCard:hover {
+    transform: translateY(-8px);
+}
+
+/* TEAM */
+.team {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+.teamCard {
+    width: 280px;
+    text-align: center;
+}
+.teamCard img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.teamCard h3 {
+    margin-top: 15px;
+    font-size: 24px;
+}
+.teamCard p {
+    font-size: 18px;
+    opacity: 0.8;
+}
